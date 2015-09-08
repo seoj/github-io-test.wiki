@@ -1,7 +1,7 @@
 # Welcome to my wiki!
 
 ## Table of Contents
-- <https://github.com/seoj/github-io-test/wiki/Lorem-ipsum>
+- [Lorem Ipsum] (https://github.com/seoj/github-io-test/wiki/Lorem-ipsum)
 - Etiam tincidunt
 - Vestibulum viverra
 
