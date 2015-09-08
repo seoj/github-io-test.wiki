@@ -1,3 +1,2 @@
-sdfgsdfgsdfg
-
-
+---
+This is a custom footer
