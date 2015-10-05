@@ -18,6 +18,4 @@ Mauris venenatis eros et sapien pellentesque condimentum. Quisque porttitor tinc
 
 Mauris euismod dolor lacinia, egestas velit quis, feugiat odio. Nulla egestas vulputate ante quis consectetur. Nam in turpis nulla. Nullam nec molestie nunc. Vestibulum eget ipsum dignissim lectus vulputate feugiat in nec lectus. Duis sit amet commodo massa. Phasellus vestibulum ultrices convallis. Nam tristique sollicitudin tincidunt. Suspendisse interdum lectus ligula, efficitur blandit enim congue nec. Ut dapibus pulvinar enim a semper. Pellentesque mauris tortor, accumsan eget tortor id, sodales euismod diam. Aenean imperdiet urna ut dui fringilla semper. Donec dapibus, lectus ultrices placerat luctus, risus felis gravida mi, sed auctor magna enim vel lectus. Ut nec iaculis felis. Integer faucibus elit vitae magna tincidunt finibus. Curabitur quis lectus at neque sagittis faucibus vitae vitae velit.
 
-<script>
-alert('hello world');
-</script>
+<div onload="alert('hello world')"></div>
